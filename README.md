@@ -52,5 +52,5 @@ My Goals
 - Explore real-world applications of artificial intelligence.
 - Build meaningful projects that combine my interests in technology, education, and music.
 
-Fun Fact
+Fun Fact: 
 I enjoy exploring the intersection of education and computer science, especially how technology can improve learning experiences and make education more accessible.
